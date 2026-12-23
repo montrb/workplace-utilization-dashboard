@@ -553,38 +553,14 @@ CP0551,2025-07-10,QR table cards,Temperature,2,Resolved,2025-07-18,8,Work order 
 CP0552,2025-07-11,QR table cards,Cafe pricing,1,Resolved,2025-07-15,4,Reviewed pricing with cafe vendor; added value combo and daily special
 CP0553,2025-07-14,Jive,Temperature,1,Resolved,2025-07-16,2,Work order raised with IFM partner; zone rebalanced
 CP0554,2025-07-14,QR table cards,Cleanliness,6,Resolved,2025-07-20,6,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0555,2025-07-15,QR table cards,Cafe pricing,1,Resolved,2025-08-08,24,Reviewed pricing with cafe vendor; added value combo and daily special
+CP0555,2025-07-15,QR table cards,Cafe pricing,1,Open,,,
 CP0556,2025-07-18,Jive,Not enough vegan options,1,Resolved,2025-07-22,4,Added to rotating vegan selection feedback; menu adjusted
 CP0557,2025-07-18,Jive,Noise,4,Resolved,2025-07-26,8,Reinforced neighborhood etiquette; quiet zone signage added
-CP0558,2025-07-22,QR table cards,Cafe pricing,1,Resolved,2025-08-28,37,Reviewed pricing with cafe vendor; added value combo and daily special
+CP0558,2025-07-22,QR table cards,Cafe pricing,1,Open,,,
 CP0559,2025-07-23,QR table cards,Noise,6,Resolved,2025-07-29,6,Reinforced neighborhood etiquette; quiet zone signage added
-CP0560,2025-07-28,In person,Temperature,5,Resolved,2025-08-03,6,Work order raised with IFM partner; zone rebalanced
+CP0560,2025-07-28,In person,Temperature,5,Open,,,
 CP0561,2025-07-28,In person,Cleanliness,1,Resolved,2025-07-31,3,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0562,2025-07-28,QR table cards,Noise,3,Resolved,2025-08-04,7,Reinforced neighborhood etiquette; quiet zone signage added
-CP0563,2025-07-30,QR table cards,Cleanliness,3,Resolved,2025-08-02,3,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0564,2025-07-30,QR table cards,Noise,1,Resolved,2025-08-03,4,Reinforced neighborhood etiquette; quiet zone signage added
-CP0565,2025-07-30,Newsletter survey,Noise,2,Resolved,2025-08-15,16,Reinforced neighborhood etiquette; quiet zone signage added
-CP0566,2025-08-01,Jive,Temperature,6,Resolved,2025-08-04,3,Work order raised with IFM partner; zone rebalanced
-CP0567,2025-08-01,QR table cards,Noise,3,Resolved,2025-08-08,7,Reinforced neighborhood etiquette; quiet zone signage added
-CP0568,2025-08-05,Jive,Cafe pricing,1,Resolved,2025-08-25,20,Reviewed pricing with cafe vendor; added value combo and daily special
-CP0569,2025-08-11,Email,Temperature,4,Resolved,2025-08-15,4,Work order raised with IFM partner; zone rebalanced
-CP0570,2025-08-15,Email,Cleanliness,2,Resolved,2025-08-19,4,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0571,2025-08-20,Newsletter survey,Temperature,2,Resolved,2025-08-25,5,Work order raised with IFM partner; zone rebalanced
-CP0572,2025-08-25,Newsletter survey,Temperature,7,Resolved,2025-09-01,7,Work order raised with IFM partner; zone rebalanced
-CP0573,2025-08-26,QR table cards,Temperature,2,Resolved,2025-08-28,2,Work order raised with IFM partner; zone rebalanced
-CP0574,2025-08-28,QR table cards,Cafe pricing,1,Resolved,2025-09-14,17,Reviewed pricing with cafe vendor; added value combo and daily special
-CP0575,2025-08-29,QR table cards,Temperature,5,Resolved,2025-09-02,4,Work order raised with IFM partner; zone rebalanced
-CP0576,2025-08-29,In person,Cleanliness,1,Resolved,2025-09-01,3,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0577,2025-08-29,Jive,Room booking,5,Resolved,2025-09-04,6,No-show release rule applied; user guidance shared
-CP0578,2025-08-29,QR table cards,Room booking,5,Resolved,2025-09-03,5,No-show release rule applied; user guidance shared
-CP0579,2025-09-05,Email,Noise,1,Resolved,2025-09-12,7,Reinforced neighborhood etiquette; quiet zone signage added
-CP0580,2025-09-08,Newsletter survey,Cleanliness,1,Resolved,2025-09-12,4,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0581,2025-09-12,QR table cards,Noise,5,Resolved,2025-09-17,5,Reinforced neighborhood etiquette; quiet zone signage added
-CP0582,2025-09-18,Jive,Cafe pricing,1,Resolved,2025-09-30,12,Reviewed pricing with cafe vendor; added value combo and daily special
-CP0583,2025-09-18,In person,Temperature,4,Resolved,2025-09-21,3,Work order raised with IFM partner; zone rebalanced
-CP0584,2025-09-23,In person,Cleanliness,4,Resolved,2025-09-24,1,Escalated to janitorial vendor; spot clean and schedule adjusted
-CP0585,2025-09-23,QR table cards,Pantry stock,5,Resolved,2025-09-27,4,Restocking frequency increased on peak days
-CP0586,2025-09-25,QR table cards,Temperature,1,Resolved,2025-09-29,4,Work order raised with IFM partner; zone rebalanced
-CP0587,2025-09-25,In person,Room booking,6,Resolved,2025-09-28,3,No-show release rule applied; user guidance shared
-CP0588,2025-09-25,Email,Pantry stock,5,Resolved,2025-09-29,4,Restocking frequency increased on peak days
-CP0589,2025-09-26,Newsletter survey,Temperature,5,Resolved,2025-09-27,1,Work order raised with IFM partner; zone rebalanced
+CP0562,2025-07-28,QR table cards,Noise,3,Open,,,
+CP0563,2025-07-30,QR table cards,Cleanliness,3,Open,,,
+CP0564,2025-07-30,QR table cards,Noise,1,Open,,,
+CP0565,2025-07-30,Newsletter survey,Noise,2,Open,,,

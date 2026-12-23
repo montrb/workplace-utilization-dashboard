@@ -164,88 +164,73 @@ EV0162,2024-10-24,Thu,11:00,60,1,Cafe and broadcast,Firm-sponsored,Site Town Hal
 EV0163,2024-10-24,Thu,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,324,229,0.7068,71,4.3,5380,Contract event budget
 EV0164,2024-10-29,Tue,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,60,47,0.7833,9,4.8,0,Wellness provider partnership
 EV0165,2024-10-31,Thu,09:00,360,1,Cafe,Wellness,Blood Drive,120,114,88,0.7719,21,4.4,0,Wellness provider partnership
-EV0166,2024-11-05,Tue,08:30,60,7,Floor pantry,Social,Floor Breakfast,200,171,122,0.7135,26,4.6,2790,Contract event budget
+EV0166,2024-11-05,Tue,08:30,60,7,Floor pantry,Social,Floor Breakfast,200,171,122,0.7135,26,4.6,3440,Contract event budget
 EV0167,2024-11-07,Thu,09:00,360,1,Cafe,Wellness,Blood Drive,120,118,100,0.8475,22,4.4,0,Wellness provider partnership
 EV0168,2024-11-12,Tue,10:00,300,5,Wellness room,Wellness,Chair Massage,48,44,35,0.7955,9,4.3,0,Wellness provider partnership
 EV0169,2024-11-12,Tue,10:00,90,1,Cafe,Firm-sponsored,Business Unit Quarterly Meeting,600,600,501,0.835,144,4.1,0,Firm-funded
-EV0170,2024-11-12,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,354,289,0.8164,85,4.6,5720,Contract event budget
+EV0170,2024-11-12,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,354,289,0.8164,85,4.6,7050,Contract event budget
 EV0171,2024-11-14,Thu,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,290,246,0.8483,70,4.1,0,Firm-funded
 EV0172,2024-11-20,Wed,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,340,326,0.9588,96,4.2,0,Firm-funded
 EV0173,2024-11-21,Thu,12:00,45,1,Cafe,Wellness,Mindfulness Session,120,113,107,0.9469,21,4.7,0,Wellness provider partnership
 EV0174,2024-12-03,Tue,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,388,347,0.8943,66,4.3,0,Firm-funded
-EV0175,2024-12-04,Wed,08:30,90,1,Cafe,Social,Coffee and Connect,400,277,238,0.8592,71,4.3,5750,Contract event budget
-EV0176,2024-12-10,Tue,15:00,180,1,Cafe and reception lounge,Social,Holiday Celebration,1400,1192,850,0.7131,156,4.6,22050,Contract event budget
+EV0175,2024-12-04,Wed,08:30,90,1,Cafe,Social,Coffee and Connect,400,277,238,0.8592,71,4.3,7090,Contract event budget
+EV0176,2024-12-10,Tue,15:00,180,1,Cafe and reception lounge,Social,Holiday Celebration,1400,1192,850,0.7131,156,4.6,27160,Contract event budget
 EV0177,2024-12-11,Wed,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,47,42,0.8936,10,4.6,0,Wellness provider partnership
 EV0178,2024-12-17,Tue,09:00,240,1,Cafe,Firm-sponsored,Community Volunteer Day,350,325,308,0.9477,70,4.3,0,Firm-funded
 EV0179,2024-12-17,Tue,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,42,31,0.7381,9,4.6,0,Wellness provider partnership
 EV0180,2024-12-18,Wed,09:00,360,1,Cafe,Wellness,Blood Drive,120,112,100,0.8929,20,4.5,0,Wellness provider partnership
-EV0181,2024-12-19,Thu,08:30,60,4,Floor pantry,Social,Floor Breakfast,200,145,100,0.6897,24,4.5,2530,Contract event budget
-EV0182,2024-12-24,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,399,308,0.7719,63,4.5,6510,Contract event budget
+EV0181,2024-12-19,Thu,08:30,60,4,Floor pantry,Social,Floor Breakfast,200,145,100,0.6897,24,4.5,3120,Contract event budget
+EV0182,2024-12-24,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,399,308,0.7719,63,4.5,8020,Contract event budget
 EV0183,2024-12-26,Thu,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,273,247,0.9048,51,4.1,0,Firm-funded
-EV0184,2024-12-31,Tue,12:00,60,1,Cafe,Social,Trivia Lunch,260,185,149,0.8054,36,4.4,3200,Contract event budget
+EV0184,2024-12-31,Tue,12:00,60,1,Cafe,Social,Trivia Lunch,260,185,149,0.8054,36,4.4,3940,Contract event budget
 EV0185,2025-01-07,Tue,11:00,60,1,Cafe and broadcast,Firm-sponsored,Site Town Hall,900,815,678,0.8319,172,4.3,0,Firm-funded
-EV0186,2025-01-08,Wed,08:30,90,1,Cafe,Social,Coffee and Connect,400,320,274,0.8562,78,4.5,6550,Contract event budget
+EV0186,2025-01-08,Wed,08:30,90,1,Cafe,Social,Coffee and Connect,400,320,274,0.8562,78,4.5,8070,Contract event budget
 EV0187,2025-01-16,Thu,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,299,286,0.9565,77,4.2,0,Firm-funded
 EV0188,2025-01-21,Tue,11:00,60,1,Cafe and broadcast,Firm-sponsored,Site Town Hall,900,894,803,0.8982,241,4.0,0,Firm-funded
-EV0189,2025-01-21,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,365,242,0.663,72,4.4,5350,Contract event budget
+EV0189,2025-01-21,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,365,242,0.663,72,4.4,6590,Contract event budget
 EV0190,2025-01-28,Tue,10:00,300,6,Wellness room,Wellness,Chair Massage,48,40,34,0.85,10,4.5,0,Wellness provider partnership
-EV0191,2025-01-29,Wed,08:30,60,6,Floor pantry,Social,Floor Breakfast,200,165,115,0.697,33,4.3,2680,Contract event budget
+EV0191,2025-01-29,Wed,08:30,60,6,Floor pantry,Social,Floor Breakfast,200,165,115,0.697,33,4.3,3300,Contract event budget
 EV0192,2025-01-30,Thu,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,133,114,0.8571,35,4.6,0,Wellness provider partnership
 EV0193,2025-02-04,Tue,10:00,90,1,Cafe,Firm-sponsored,Business Unit Quarterly Meeting,600,600,600,1.0,161,4.1,0,Firm-funded
 EV0194,2025-02-12,Wed,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,139,118,0.8489,25,4.5,0,Wellness provider partnership
-EV0195,2025-02-18,Tue,08:30,90,1,Cafe,Social,Coffee and Connect,400,316,242,0.7658,69,4.2,5940,Contract event budget
+EV0195,2025-02-18,Tue,08:30,90,1,Cafe,Social,Coffee and Connect,400,316,242,0.7658,69,4.2,7320,Contract event budget
 EV0196,2025-02-19,Wed,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,294,237,0.8061,55,4.4,0,Firm-funded
 EV0197,2025-02-19,Wed,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,52,44,0.8462,9,4.7,0,Wellness provider partnership
 EV0198,2025-02-26,Wed,09:00,420,4,Mail room annex,Wellness,Flu Shot Clinic,350,288,258,0.8958,58,4.7,0,Wellness provider partnership
-EV0199,2025-02-27,Thu,12:00,60,1,Cafe,Social,Trivia Lunch,260,213,164,0.77,50,4.4,3210,Contract event budget
+EV0199,2025-02-27,Thu,12:00,60,1,Cafe,Social,Trivia Lunch,260,213,164,0.77,50,4.4,3960,Contract event budget
 EV0200,2025-03-04,Tue,09:00,420,4,Mail room annex,Wellness,Flu Shot Clinic,350,331,257,0.7764,61,4.8,0,Wellness provider partnership
 EV0201,2025-03-05,Wed,10:00,300,3,Wellness room,Wellness,Chair Massage,48,45,30,0.6667,6,4.6,0,Wellness provider partnership
 EV0202,2025-03-05,Wed,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,365,350,0.9589,103,4.4,0,Firm-funded
 EV0203,2025-03-07,Fri,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,60,43,0.7167,9,4.7,0,Wellness provider partnership
-EV0204,2025-03-18,Tue,14:00,90,7,Reception lounge,Social,Ice Cream Social,550,480,367,0.7646,111,4.2,7730,Contract event budget
-EV0205,2025-03-20,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,339,229,0.6755,60,4.6,4940,Contract event budget
-EV0206,2025-03-25,Tue,14:00,90,7,Reception lounge,Social,Ice Cream Social,550,482,323,0.6701,74,4.4,7140,Contract event budget
+EV0204,2025-03-18,Tue,14:00,90,7,Reception lounge,Social,Ice Cream Social,550,480,367,0.7646,111,4.2,9530,Contract event budget
+EV0205,2025-03-20,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,339,229,0.6755,60,4.6,6090,Contract event budget
+EV0206,2025-03-25,Tue,14:00,90,7,Reception lounge,Social,Ice Cream Social,550,482,323,0.6701,74,4.4,8800,Contract event budget
 EV0207,2025-03-26,Wed,10:00,90,1,Cafe,Firm-sponsored,Business Unit Quarterly Meeting,600,465,437,0.9398,124,4.4,0,Firm-funded
-EV0208,2025-04-08,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,351,268,0.7635,82,5.0,5970,Contract event budget
+EV0208,2025-04-08,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,351,268,0.7635,82,5.0,7360,Contract event budget
 EV0209,2025-04-11,Fri,09:00,360,1,Cafe,Wellness,Blood Drive,120,112,76,0.6786,19,4.7,0,Wellness provider partnership
-EV0210,2025-04-17,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,296,205,0.6926,44,4.3,4090,Contract event budget
-EV0211,2025-04-22,Tue,12:00,60,1,Cafe,Social,Trivia Lunch,260,246,189,0.7683,59,4.1,3860,Contract event budget
+EV0210,2025-04-17,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,296,205,0.6926,44,4.3,5040,Contract event budget
+EV0211,2025-04-22,Tue,12:00,60,1,Cafe,Social,Trivia Lunch,260,246,189,0.7683,59,4.1,4760,Contract event budget
 EV0212,2025-04-22,Tue,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,55,50,0.9091,14,4.5,0,Wellness provider partnership
 EV0213,2025-04-24,Thu,10:00,90,1,Cafe,Firm-sponsored,Business Unit Quarterly Meeting,600,600,568,0.9467,133,4.2,0,Firm-funded
 EV0214,2025-04-24,Thu,11:00,60,1,Cafe and broadcast,Firm-sponsored,Site Town Hall,900,900,790,0.8778,153,3.8,0,Firm-funded
 EV0215,2025-04-25,Fri,12:00,45,1,Cafe,Wellness,Mindfulness Session,120,120,82,0.6833,25,4.6,0,Wellness provider partnership
 EV0216,2025-05-06,Tue,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,373,310,0.8311,64,4.4,0,Firm-funded
-EV0217,2025-05-13,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,367,265,0.7221,52,4.1,5310,Contract event budget
+EV0217,2025-05-13,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,367,265,0.7221,52,4.1,6540,Contract event budget
 EV0218,2025-05-14,Wed,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,150,118,0.7867,32,4.2,0,Wellness provider partnership
 EV0219,2025-05-22,Thu,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,150,121,0.8067,24,4.9,0,Wellness provider partnership
 EV0220,2025-05-27,Tue,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,400,359,0.8975,102,4.2,0,Firm-funded
-EV0221,2025-05-27,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,350,273,0.78,71,4.5,6630,Contract event budget
+EV0221,2025-05-27,Tue,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,350,273,0.78,71,4.5,8170,Contract event budget
 EV0222,2025-05-29,Thu,09:00,420,4,Mail room annex,Wellness,Flu Shot Clinic,350,321,253,0.7882,67,4.9,0,Wellness provider partnership
-EV0223,2025-06-05,Thu,08:30,60,6,Floor pantry,Social,Floor Breakfast,200,148,104,0.7027,19,4.4,2620,Contract event budget
-EV0224,2025-06-10,Tue,08:30,90,1,Cafe,Social,Coffee and Connect,400,346,280,0.8092,52,4.2,6140,Contract event budget
-EV0225,2025-06-12,Thu,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,382,275,0.7199,58,4.6,6010,Contract event budget
+EV0223,2025-06-05,Thu,08:30,60,6,Floor pantry,Social,Floor Breakfast,200,148,104,0.7027,19,4.4,3230,Contract event budget
+EV0224,2025-06-10,Tue,08:30,90,1,Cafe,Social,Coffee and Connect,400,346,280,0.8092,52,4.2,7570,Contract event budget
+EV0225,2025-06-12,Thu,16:30,120,7,Reception lounge,Social,Harbor View Happy Hour,450,382,275,0.7199,58,4.6,7410,Contract event budget
 EV0226,2025-06-24,Tue,11:00,60,1,Cafe and broadcast,Firm-sponsored,Site Town Hall,900,900,831,0.9233,160,4.2,0,Firm-funded
 EV0227,2025-06-25,Wed,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,129,95,0.7364,19,4.8,0,Wellness provider partnership
 EV0228,2025-06-27,Fri,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,290,205,0.7069,60,4.2,0,Firm-funded
 EV0229,2025-07-08,Tue,12:00,45,1,Cafe,Wellness,Mindfulness Session,120,108,83,0.7685,19,4.7,0,Wellness provider partnership
-EV0230,2025-07-09,Wed,12:00,60,1,Cafe,Social,Trivia Lunch,260,177,116,0.6554,27,4.6,2500,Contract event budget
+EV0230,2025-07-09,Wed,12:00,60,1,Cafe,Social,Trivia Lunch,260,177,116,0.6554,27,4.6,3080,Contract event budget
 EV0231,2025-07-17,Thu,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,267,231,0.8652,49,4.5,0,Firm-funded
 EV0232,2025-07-17,Thu,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,288,281,0.9757,52,4.2,0,Firm-funded
 EV0233,2025-07-22,Tue,09:00,240,1,Cafe,Firm-sponsored,Community Volunteer Day,350,334,316,0.9461,100,3.8,0,Firm-funded
-EV0234,2025-07-25,Fri,08:30,90,1,Cafe,Social,Coffee and Connect,400,381,231,0.6063,56,4.3,4810,Contract event budget
+EV0234,2025-07-25,Fri,08:30,90,1,Cafe,Social,Coffee and Connect,400,381,231,0.6063,56,4.3,5930,Contract event budget
 EV0235,2025-07-31,Thu,12:00,45,1,Cafe,Wellness,Mindfulness Session,120,111,80,0.7207,21,4.7,0,Wellness provider partnership
-EV0236,2025-08-06,Wed,12:00,60,1,Cafe,Social,Trivia Lunch,260,196,142,0.7245,40,4.4,3050,Contract event budget
-EV0237,2025-08-07,Thu,10:00,90,1,Cafe,Firm-sponsored,Business Unit Quarterly Meeting,600,600,534,0.89,111,4.2,0,Firm-funded
-EV0238,2025-08-11,Mon,12:15,45,7,Reception lounge,Wellness,Lunchtime Yoga,60,48,42,0.875,10,4.3,0,Wellness provider partnership
-EV0239,2025-08-12,Tue,10:00,300,3,Wellness room,Wellness,Chair Massage,48,44,37,0.8409,10,4.7,0,Wellness provider partnership
-EV0240,2025-08-14,Thu,12:00,90,1,Cafe,Social,Heritage Month Celebration,450,343,273,0.7959,83,4.6,6770,Contract event budget
-EV0241,2025-08-19,Tue,12:00,60,1,Cafe,Firm-sponsored,Learning Lunch,300,283,236,0.8339,54,4.3,0,Firm-funded
-EV0242,2025-08-19,Tue,14:00,90,7,Reception lounge,Social,Ice Cream Social,550,449,285,0.6347,56,4.3,7120,Contract event budget
-EV0243,2025-08-28,Thu,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,384,320,0.8333,72,4.2,0,Firm-funded
-EV0244,2025-09-11,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,330,256,0.7758,55,4.5,6600,Contract event budget
-EV0245,2025-09-16,Tue,09:00,240,1,Cafe,Firm-sponsored,Community Volunteer Day,350,350,304,0.8686,64,4.3,0,Firm-funded
-EV0246,2025-09-18,Thu,08:30,90,1,Cafe,Social,Coffee and Connect,400,355,276,0.7775,84,4.6,5420,Contract event budget
-EV0247,2025-09-18,Thu,12:00,60,1,Cafe,Firm-sponsored,Charity Drive Kickoff,400,391,363,0.9284,105,4.0,0,Firm-funded
-EV0248,2025-09-25,Thu,09:00,360,1,Cafe,Wellness,Blood Drive,120,116,107,0.9224,23,4.1,0,Wellness provider partnership
-EV0249,2025-09-25,Thu,12:00,60,1,Cafe,Wellness,Nutrition Talk,150,128,109,0.8516,27,4.8,0,Wellness provider partnership
-EV0250,2025-09-30,Tue,12:00,60,1,Cafe,Social,Trivia Lunch,260,201,140,0.6965,27,4.6,3580,Contract event budget

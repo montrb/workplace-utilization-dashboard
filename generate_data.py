@@ -4,7 +4,7 @@ Data generator for the Workplace Utilization Dashboard.
 
 Builds the data model of a hybrid-workplace KPI program run at a
 seven-floor, 242,000 sq ft financial services campus (November 2022 to
-September 2025), calibrated to the program's operating scale and observed
+July 2025), calibrated to the program's operating scale and observed
 patterns, with figures modified to preserve confidentiality.
 
 Outputs
@@ -29,7 +29,11 @@ DATA_DIR = ROOT
 ASSET_DIR = ROOT
 
 START = date(2022, 11, 1)
-END = date(2025, 9, 30)
+END = date(2025, 7, 31)  # last day of data reported
+# The random streams are simulated through this date and then trimmed to END,
+# so that every record up to END is reproducible.
+SIM_END = date(2025, 9, 30)
+CY3_START = "2024-11"
 
 SITE = {
     "client": "Global Financial Services Firm",
@@ -113,7 +117,7 @@ def month_key(d):
 
 def business_days():
     d = START
-    while d <= END:
+    while d <= SIM_END:
         if d.weekday() < 5 and d not in HOLIDAYS:
             yield d
         d += timedelta(days=1)
@@ -150,7 +154,7 @@ for f in range(2, 8):
 
 def months_list():
     out, y, m = [], START.year, START.month
-    while (y, m) <= (END.year, END.month):
+    while (y, m) <= (SIM_END.year, SIM_END.month):
         out.append(f"{y:04d}-{m:02d}")
         m += 1
         if m == 13:
@@ -400,7 +404,7 @@ def build_feedback(site_month_rate, overall_rate):
     days_by_month = defaultdict(list)
     for d in business_days():
         days_by_month[month_key(d)].append(d)
-    end = END
+    end = SIM_END
 
     # Complaints ------------------------------------------------------------
     c_cols = ["complaint_id", "date_logged", "source", "category", "floor", "status",
@@ -490,7 +494,7 @@ def build_feedback(site_month_rate, overall_rate):
               "VP Regional Client Services": "Workplace experience team", "Workplace experience team": "Workplace experience team"}
     r_rows = []
     d = START + timedelta(days=(3 - START.weekday()) % 7)  # Thursdays
-    while d <= END:
+    while d <= SIM_END:
         if d not in HOLIDAYS:
             for _ in range(max(1, poisson(3.6))):
                 cat, raised, items, med = rng.choice(templates)
@@ -502,7 +506,7 @@ def build_feedback(site_month_rate, overall_rate):
                 days_open = max(1, round(rng.lognormvariate(math.log(med * (0.7 if pri == "High" else 1.0)), 0.6)))
                 owner = owners[raised] if rng.random() < 0.7 else rng.choice(sorted(set(owners.values())))
                 closed = d + timedelta(days=days_open)
-                if closed > END:
+                if closed > SIM_END:
                     status = "Monitoring" if rng.random() < 0.3 else "Open"
                     r_rows.append([None, d.isoformat(), raised, cat, text, fl, pri, owner, status, "", ""])
                 else:
@@ -512,6 +516,59 @@ def build_feedback(site_month_rate, overall_rate):
     for i, r in enumerate(r_rows, 1):
         r[0] = f"RCS{i:04d}"
     return (c_cols, c_rows), (s_cols, s_rows), (r_cols, r_rows)
+
+
+def fit_total(rows, col, target):
+    """Scale rows[col] to target in $10 steps; the largest row takes the rounding."""
+    scale = target / sum(r[col] for r in rows)
+    for r in rows:
+        r[col] = int(round(r[col] * scale, -1))
+    max(rows, key=lambda r: r[col])[col] += int(target - sum(r[col] for r in rows))
+
+
+def trim_to_end(tables):
+    """Drop records after END. Contract-year 3 event spend for each site is
+    respread over the remaining months, so site and contract totals hold."""
+    end, end_month = END.isoformat(), END.isoformat()[:7]
+    spend_cols, spend = tables["site_event_spend_monthly"]
+    full = defaultdict(int)
+    for r in spend:
+        if r[0] >= CY3_START:
+            full[r[1]] += r[7]
+
+    for name, (cols, rows) in list(tables.items()):
+        for key, limit in (("date", end), ("date_logged", end), ("meeting_date", end),
+                           ("week_start", end), ("month", end_month)):
+            if key in cols:
+                i = cols.index(key)
+                tables[name] = (cols, [r for r in rows if r[i] <= limit])
+                break
+
+    # items closed after END were still open at END
+    for r in tables["complaints"][1]:
+        if r[6] > end:
+            r[5:9] = ["Open", "", "", ""]
+    for r in tables["rcs_log"][1]:
+        if r[9] > end:
+            r[8:11] = ["Open", "", ""]
+
+    # home site: event costs, then the monthly summary built from them
+    events = tables["events"][1]
+    fit_total([e for e in events if e[7] == "Social" and e[1][:7] >= CY3_START], 15, full["BAL"])
+    spend = tables["site_event_spend_monthly"][1]
+    for r in spend:
+        if r[1] == "BAL":
+            r[7] = sum(e[15] for e in events if e[7] == "Social" and e[1][:7] == r[0])
+
+    # satellite sites
+    for sid, total in full.items():
+        if sid == "BAL":
+            continue
+        rows = [r for r in spend if r[1] == sid and r[0] >= CY3_START]
+        before = sum(r[7] for r in rows)
+        for r in rows:
+            r[6] = round(r[6] * total / before)
+        fit_total(rows, 7, total)
 
 
 def write_csv(name, cols, rows):
@@ -684,11 +741,14 @@ def main():
     tables["catering_orders"] = build_catering(site_month_rate, overall_rate)
     tables["complaints"], tables["csat_monthly"], tables["rcs_log"] = build_feedback(site_month_rate, overall_rate)
 
+    trim_to_end(tables)
+    months = [m for m in MONTHS if m <= END.isoformat()[:7]]
+
     # Write outputs ---------------------------------------------------------
     for name, (cols, rows) in tables.items():
         write_csv(f"{name}.csv", cols, rows)
 
-    payload = {"site": SITE, "months": MONTHS, "managers": MANAGERS,
+    payload = {"site": SITE, "months": months, "managers": MANAGERS,
                "event_budget": CONTRACT_EVENT_BUDGET, "csat_target": 0.88, "vegan_fix": VEGAN_FIX.isoformat(),
                "floors": [dict(zip(floor_cols, r)) for r in floor_rows]}
     for name, (cols, rows) in tables.items():

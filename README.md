@@ -1,6 +1,6 @@
 # Workplace Utilization Dashboard
 
-An interactive recreation of the hybrid-workplace KPI dashboard I designed and ran for a seven-floor, 242,000 sq ft financial services campus in Baltimore, serving more than 2,000 assigned employees, with an average of about 1,200 on site each day, from November 2022 to September 2025.
+An interactive recreation of the hybrid-workplace KPI dashboard I designed and ran for a seven-floor, 242,000 sq ft financial services campus in Baltimore, serving more than 2,000 assigned employees, with an average of about 1,200 on site each day, from November 2022 to July 2025.
 
 **Live dashboard:** https://montrb.github.io/workplace-utilization-dashboard/
 **Tableau Public version:** see [TABLEAU_BUILD_GUIDE.md](TABLEAU_BUILD_GUIDE.md)
@@ -57,7 +57,7 @@ Every view responds to a **month range**, and floor-level views also respond to 
 - **Tuesday to Thursday peaks.** Midweek attendance runs roughly double Monday and Friday, so peak-day demand, not average demand, sets desk, locker and room requirements.
 - **Lunch-hour camping in focus rooms.** Between 11:00 and 13:59, focus rooms are occupied far more often than they are booked, and average dwell time roughly doubles. Employees were using focus rooms through lunch without reservations.
 - **Technology adoption.** Support tickets and manual booking requests to the corporate services mailbox fell sharply as employees moved to self-service booking.
-- **Events bring people in.** Tuesday to Thursday attendance runs about 3.6 points higher on days with an event than on days without one. Firm-sponsored events draw the largest audiences (about 410 per event), followed by social (about 240) and wellness (about 95).
+- **Events bring people in.** Tuesday to Thursday attendance runs about 3.7 points higher on days with an event than on days without one. Firm-sponsored events draw the largest audiences (about 410 per event), followed by social (about 240) and wellness (about 95).
 - **Only social events draw on the contract budget.** Wellness programming was delivered through a wellness provider partnership and firm-sponsored events were funded by the firm. Social events, with catering and beverage service, account for all contract event spend.
 - **A $750,000 event budget across seven sites.** The home site used 65% of the contract event budget; the rest supported six satellite sites that opened after it, some of which later moved to reduced scope or ended. The workplace team peaked at 14 people in July 2024: one manager and 13 dotted-line reports.
 - **Vegan options drove the top complaint.** "Not enough vegan options" led complaints through mid-2023. A rotating selection of vegan options, introduced in September 2023, cut those complaints from about 9 a month to about 1, and cafe and catering CSAT rose about eight points.
@@ -109,7 +109,7 @@ Example, Site Town Hall, 24 June 2025 (Floor 1, Firm-sponsored): 831 / 900 = **9
 Example, two events scored 4.0 with 100 responses and 5.0 with 20 responses: (4.0 x 100 + 5.0 x 20) / 120 = **4.17**, not the simple average of 4.5
 
 **Cost per social attendee** = contract event spend / social event attendees (wellness and firm-sponsored events carry no contract cost)
-Example, home site: $487,520 / 21,317 = **$22.87**
+Example, home site: $487,520 / 19,945 = **$24.44**
 
 **Home site share of the event budget** = home site contract event spend / total contract event spend
 Example: $487,520 / $750,000 = **65.0%**
@@ -121,7 +121,7 @@ Example, July 2024: 7 sites x 2 people = **14** (1 manager and 13 dotted-line re
 Example, order CT00501, 1 November 2023, Human Resources working lunch: 32 x $27.81 = **$889.92**, charged back 7 days later
 
 **Order accuracy** = orders delivered as ordered / orders processed
-Example, full period: 1,525 / 1,610 = **94.7%**
+Example, full period: 1,425 / 1,508 = **94.5%**
 
 **CSAT** = responses rating 4 or 5 on a 5-point scale / total responses, compared with the 88% target
 Example, QR table cards, March 2024: (69 + 69 + 73 + 66) / (77 + 73 + 79 + 75) = 277 / 304 = **91.1%**, above target
@@ -133,10 +133,10 @@ Example, complaint CP0180, "Not enough vegan options," logged 7 July 2023 and re
 Example, item RCS0073, furniture refresh on floor 1, raised 23 March 2023 and closed 23 April 2023 = **31 days**
 
 **Event-day attendance lift** = attendance rate on Tuesday to Thursday event days - attendance rate on Tuesday to Thursday days with no event
-Example, all floors, full period: 76.0% - 72.4% = **3.6 points**. Limiting both sides to Tuesday to Thursday keeps the comparison fair, because most events are scheduled midweek.
+Example, all floors, full period: 75.8% - 72.1% = **3.7 points**. Limiting both sides to Tuesday to Thursday keeps the comparison fair, because most events are scheduled midweek.
 
 **Mailbox request reduction** = (average of first 3 months - average of latest 3 months) / average of first 3 months
-Example, full period: (337 - 35) / 337 = **89.6%**
+Example, full period: (337 - 34.7) / 337 = **89.7%**
 
 ## Data dictionary
 

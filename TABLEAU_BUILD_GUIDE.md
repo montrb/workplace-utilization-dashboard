@@ -27,7 +27,7 @@ Parameters work across every data source, which is what lets one floor selector 
 
 1. **Select Floor**: Data type String, Allowable values List: `All`, `1`, `2`, `3`, `4`, `5`, `6`, `7`. Current value `All`.
 2. **Start Month**: Data type Date, Current value 1 November 2022.
-3. **End Month**: Data type Date, Current value 30 September 2025.
+3. **End Month**: Data type Date, Current value 31 July 2025.
 
 Right-click each parameter > **Show Parameter**.
 
@@ -130,7 +130,7 @@ Worked example: an event scored 4.0 from 100 responses and another scored 5.0 fr
 ```
 SUM([Cost Usd]) / SUM(IF [Category] = "Social" THEN [Attendees] END)
 ```
-Only social events draw on the contract event budget; wellness and firm-sponsored events carry no contract cost. Worked example: $487,520 / 21,317 = $22.87.
+Only social events draw on the contract event budget; wellness and firm-sponsored events carry no contract cost. Worked example: $487,520 / 19,945 = $24.44.
 
 **Home Site Share** (site_event_spend_monthly)
 ```
@@ -142,7 +142,7 @@ Worked example: $487,520 / $750,000 = 65.0%.
 ```
 SUM(IF [Order Accurate] = "Yes" THEN 1 ELSE 0 END) / COUNT([Order Id])
 ```
-Worked example: 1,525 / 1,610 = 94.7%. Create Coding Accuracy the same way from Chargeback Coded Correctly.
+Worked example: 1,425 / 1,508 = 94.5%. Create Coding Accuracy the same way from Chargeback Coded Correctly.
 
 **CSAT** (csat_monthly)
 ```
@@ -164,7 +164,7 @@ Worked example: QR table cards, March 2024: 277 / 304 = 91.1%, above the 88% tar
 SUM(IF [Event Day] = "Yes" AND [Weekday Group] = "Midweek peak" THEN [Badge Swipes] END)
 / SUM(IF [Event Day] = "Yes" AND [Weekday Group] = "Midweek peak" THEN [Assigned Headcount] END)
 ```
-Duplicate the field and change "Yes" to "No" for the non-event version. Worked example: all floors, full period: 76.0% on event days against 72.4% on other days, a lift of 3.6 points.
+Duplicate the field and change "Yes" to "No" for the non-event version. Worked example: all floors, full period: 75.8% on event days against 72.1% on other days, a lift of 3.7 points.
 
 Format every rate as Percentage with one decimal place (right-click > **Default Properties > Number Format**).
 
@@ -253,8 +253,8 @@ Focus Booked vs Occupied | Focus Dwell by Hour
 ## 8. Quality checks
 
 - Select Floor 4 and confirm the Wellness Rooms dashboard shows no data (wellness rooms are on floors 2, 3, 5 and 6 only).
-- With all floors selected and the full date range, Executive Summary attendance should be about 59.1% (about 1,212 badge-ins per day) and midweek attendance about 74.0%, matching the web version.
-- On the Events dashboard with all categories, confirm 250 events, 63,123 attendees and an 81.8% show rate, with firm-sponsored highest in attendees and contract event spend of $487,520, all from social events.
+- With all floors selected and the full date range, Executive Summary attendance should be about 58.9% (about 1,208 badge-ins per day) and midweek attendance about 73.6%, matching the web version.
+- On the Events dashboard with all categories, confirm 235 events, 59,699 attendees and an 81.8% show rate, with firm-sponsored highest in attendees and contract event spend of $487,520, all from social events.
 - On the Sites dashboard, confirm total spend of $750,000, a 65% home site share and a peak team of 14 in July 2024.
-- On the CSAT dashboard, confirm 89.4% overall and September 2023 as the first month at or above 88%.
+- On the CSAT dashboard, confirm 89.3% overall and September 2023 as the first month at or above 88%.
 - Confirm Tuesday, Wednesday and Thursday are the three tallest bars on Attendance by Weekday.

@@ -93,69 +93,59 @@ month,site_id,site_label,status,workplace_staff,social_events,attendees,spend_us
 2024-10,UT-B,Utah Site B,Active,2,1,78,2510
 2024-10,IL,Illinois Site,Active,2,1,55,1770
 2024-10,CA,California Site,Active,2,1,90,2450
-2024-11,BAL,Baltimore Waterfront Campus,Active,2,2,411,8510
-2024-11,GA-A,Georgia Site A,Active,2,1,95,2830
-2024-11,GA-B,Georgia Site B,Active,2,1,48,1490
-2024-11,UT-A,Utah Site A,Active,2,1,53,1460
-2024-11,UT-B,Utah Site B,Active,2,1,47,1450
+2024-11,BAL,Baltimore Waterfront Campus,Active,2,2,411,10490
+2024-11,GA-A,Georgia Site A,Active,2,1,117,3500
+2024-11,GA-B,Georgia Site B,Active,2,1,60,1850
+2024-11,UT-A,Utah Site A,Active,2,1,58,1590
+2024-11,UT-B,Utah Site B,Active,2,1,52,1610
 2024-11,IL,Illinois Site,Active,2,1,102,2810
 2024-11,CA,California Site,Active,2,1,59,1860
-2024-12,BAL,Baltimore Waterfront Campus,Active,2,5,1645,40040
-2024-12,GA-A,Georgia Site A,Active,2,1,81,2430
-2024-12,GA-B,Georgia Site B,Active,2,1,86,2450
-2024-12,UT-A,Utah Site A,Active,2,1,80,2370
-2024-12,UT-B,Utah Site B,Active,2,1,89,2480
+2024-12,BAL,Baltimore Waterfront Campus,Active,2,5,1645,49330
+2024-12,GA-A,Georgia Site A,Active,2,1,100,3000
+2024-12,GA-B,Georgia Site B,Active,2,1,107,3040
+2024-12,UT-A,Utah Site A,Active,2,1,87,2580
+2024-12,UT-B,Utah Site B,Active,2,1,99,2750
 2024-12,IL,Illinois Site,Active,2,1,96,2540
 2024-12,CA,California Site,Active,2,1,58,1540
-2025-01,BAL,Baltimore Waterfront Campus,Active,2,3,631,14580
-2025-01,GA-A,Georgia Site A,Active,2,1,78,2570
-2025-01,GA-B,Georgia Site B,Active,2,1,48,1250
-2025-01,UT-A,Utah Site A,Active,2,1,62,1760
-2025-01,UT-B,Utah Site B,Active,2,1,39,1170
+2025-01,BAL,Baltimore Waterfront Campus,Active,2,3,631,17960
+2025-01,GA-A,Georgia Site A,Active,2,1,96,3180
+2025-01,GA-B,Georgia Site B,Active,2,1,60,1550
+2025-01,UT-A,Utah Site A,Active,2,1,68,1920
+2025-01,UT-B,Utah Site B,Active,2,1,43,1300
 2025-01,IL,Illinois Site,Active,2,1,84,2550
 2025-01,CA,California Site,Active,2,1,86,2670
-2025-02,BAL,Baltimore Waterfront Campus,Active,2,2,406,9150
-2025-02,GA-A,Georgia Site A,Active,2,1,95,2720
-2025-02,GA-B,Georgia Site B,Active,2,1,72,2380
-2025-02,UT-A,Utah Site A,Active,2,1,42,1270
-2025-02,UT-B,Utah Site B,Active,2,1,82,2480
+2025-02,BAL,Baltimore Waterfront Campus,Active,2,2,406,11280
+2025-02,GA-A,Georgia Site A,Active,2,1,117,3360
+2025-02,GA-B,Georgia Site B,Active,2,1,89,2950
+2025-02,UT-A,Utah Site A,Active,2,1,46,1380
+2025-02,UT-B,Utah Site B,Active,2,1,91,2760
 2025-02,IL,Illinois Site,Active,2,1,103,2960
 2025-02,CA,California Site,Active,2,1,79,2330
-2025-03,BAL,Baltimore Waterfront Campus,Active,2,3,919,19810
-2025-03,GA-A,Georgia Site A,Active,2,1,123,3280
-2025-03,GA-B,Georgia Site B,Active,2,1,50,1630
-2025-03,UT-A,Utah Site A,Active,2,1,45,1470
-2025-03,UT-B,Utah Site B,Active,2,1,44,1510
+2025-03,BAL,Baltimore Waterfront Campus,Active,2,3,919,24420
+2025-03,GA-A,Georgia Site A,Active,2,1,152,4060
+2025-03,GA-B,Georgia Site B,Active,2,1,62,2020
+2025-03,UT-A,Utah Site A,Active,2,1,49,1600
+2025-03,UT-B,Utah Site B,Active,2,1,49,1680
 2025-03,IL,Illinois Site,Active,2,1,75,2460
-2025-04,BAL,Baltimore Waterfront Campus,Active,2,3,662,13920
-2025-04,GA-A,Georgia Site A,Active,2,1,60,1820
-2025-04,GA-B,Georgia Site B,Active,2,1,83,2410
-2025-04,UT-A,Utah Site A,Reduced scope,1,1,23,670
-2025-04,UT-B,Utah Site B,Reduced scope,1,1,43,1150
+2025-04,BAL,Baltimore Waterfront Campus,Active,2,3,662,17160
+2025-04,GA-A,Georgia Site A,Active,2,1,74,2250
+2025-04,GA-B,Georgia Site B,Active,2,1,103,2990
+2025-04,UT-A,Utah Site A,Reduced scope,1,1,25,730
+2025-04,UT-B,Utah Site B,Reduced scope,1,1,48,1280
 2025-04,IL,Illinois Site,Active,2,1,95,2640
-2025-05,BAL,Baltimore Waterfront Campus,Active,2,2,538,11940
-2025-05,GA-A,Georgia Site A,Active,2,1,110,3280
-2025-05,GA-B,Georgia Site B,Active,2,1,43,1250
-2025-05,UT-A,Utah Site A,Reduced scope,1,1,33,1090
-2025-05,UT-B,Utah Site B,Reduced scope,1,1,36,1030
+2025-05,BAL,Baltimore Waterfront Campus,Active,2,2,538,14710
+2025-05,GA-A,Georgia Site A,Active,2,1,136,4050
+2025-05,GA-B,Georgia Site B,Active,2,1,53,1550
+2025-05,UT-A,Utah Site A,Reduced scope,1,1,36,1190
+2025-05,UT-B,Utah Site B,Reduced scope,1,1,40,1150
 2025-05,IL,Illinois Site,Active,2,1,59,1720
-2025-06,BAL,Baltimore Waterfront Campus,Active,2,3,659,14770
-2025-06,GA-A,Georgia Site A,Active,2,1,114,3240
-2025-06,GA-B,Georgia Site B,Active,2,1,75,2190
-2025-06,UT-A,Utah Site A,Reduced scope,1,1,45,1170
-2025-06,UT-B,Utah Site B,Reduced scope,1,1,21,600
-2025-07,BAL,Baltimore Waterfront Campus,Active,2,2,347,7310
-2025-07,GA-A,Georgia Site A,Active,2,1,81,2300
-2025-07,GA-B,Georgia Site B,Active,2,1,84,2740
-2025-07,UT-A,Utah Site A,Reduced scope,1,1,19,520
-2025-07,UT-B,Utah Site B,Reduced scope,1,1,28,780
-2025-08,BAL,Baltimore Waterfront Campus,Active,2,3,700,16940
-2025-08,GA-A,Georgia Site A,Active,2,1,115,3060
-2025-08,GA-B,Georgia Site B,Active,2,1,68,1870
-2025-08,UT-A,Utah Site A,Reduced scope,1,1,17,560
-2025-08,UT-B,Utah Site B,Reduced scope,1,1,29,800
-2025-09,BAL,Baltimore Waterfront Campus,Active,2,3,672,15600
-2025-09,GA-A,Georgia Site A,Active,2,1,87,2720
-2025-09,GA-B,Georgia Site B,Active,2,1,90,2420
-2025-09,UT-A,Utah Site A,Reduced scope,1,1,16,500
-2025-09,UT-B,Utah Site B,Reduced scope,1,1,20,620
+2025-06,BAL,Baltimore Waterfront Campus,Active,2,3,659,18210
+2025-06,GA-A,Georgia Site A,Active,2,1,141,4010
+2025-06,GA-B,Georgia Site B,Active,2,1,93,2720
+2025-06,UT-A,Utah Site A,Reduced scope,1,1,49,1280
+2025-06,UT-B,Utah Site B,Reduced scope,1,1,23,670
+2025-07,BAL,Baltimore Waterfront Campus,Active,2,2,347,9010
+2025-07,GA-A,Georgia Site A,Active,2,1,100,2840
+2025-07,GA-B,Georgia Site B,Active,2,1,104,3410
+2025-07,UT-A,Utah Site A,Reduced scope,1,1,21,570
+2025-07,UT-B,Utah Site B,Reduced scope,1,1,31,870

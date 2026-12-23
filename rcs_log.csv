@@ -494,51 +494,17 @@ RCS0492,2025-06-26,IFM partner,Health and safety,Severe weather early closure,0,
 RCS0493,2025-06-26,VP Regional Client Services,Event support,Heritage month programming,0,Medium,Workplace experience team,Closed,2025-07-09,13
 RCS0494,2025-07-03,Service vendor,Vendor performance,Catering delivery late arrival,0,Medium,Service vendor,Closed,2025-07-30,27
 RCS0495,2025-07-03,IFM partner,Maintenance,Water leak in floor 2 pantry,2,Low,IFM partner,Closed,2025-07-10,7
-RCS0496,2025-07-03,VP Regional Client Services,Event support,Client visit hospitality,0,High,Workplace experience team,Closed,2025-08-07,35
-RCS0497,2025-07-10,IFM partner,Building project,Restroom renovation on floor 6,6,High,IFM partner,Closed,2025-08-10,31
+RCS0496,2025-07-03,VP Regional Client Services,Event support,Client visit hospitality,0,High,Workplace experience team,Open,,
+RCS0497,2025-07-10,IFM partner,Building project,Restroom renovation on floor 6,6,High,IFM partner,Open,,
 RCS0498,2025-07-10,Service vendor,Vendor performance,Janitorial coverage gaps on floor 7,7,High,IFM partner,Closed,2025-07-19,9
 RCS0499,2025-07-10,VP Regional Client Services,Event support,Holiday celebration planning,0,Medium,Workplace experience team,Closed,2025-07-24,14
 RCS0500,2025-07-10,Workplace experience team,Workplace programs,Locker app rollout follow-up,0,Medium,Service vendor,Closed,2025-07-17,7
 RCS0501,2025-07-17,Workplace experience team,Workplace programs,Locker app rollout follow-up,0,Low,Workplace experience team,Open,,
-RCS0502,2025-07-17,VP Regional Client Services,Space change,Neighborhood reassignment on floor 1,1,Medium,Workplace experience team,Closed,2025-08-29,43
-RCS0503,2025-07-24,VP Regional Client Services,Space change,Desk count adjustment on floor 2,2,Medium,Workplace experience team,Closed,2025-08-06,13
-RCS0504,2025-07-24,VP Regional Client Services,Event support,Volunteer day logistics,0,Low,Workplace experience team,Closed,2025-08-11,18
+RCS0502,2025-07-17,VP Regional Client Services,Space change,Neighborhood reassignment on floor 1,1,Medium,Workplace experience team,Open,,
+RCS0503,2025-07-24,VP Regional Client Services,Space change,Desk count adjustment on floor 2,2,Medium,Workplace experience team,Open,,
+RCS0504,2025-07-24,VP Regional Client Services,Event support,Volunteer day logistics,0,Low,Workplace experience team,Open,,
 RCS0505,2025-07-24,IFM partner,Building project,Furniture refresh on floor 1,1,Medium,IFM partner,Open,,
 RCS0506,2025-07-24,IFM partner,Health and safety,Floor warden roster update,0,Medium,IFM partner,Closed,2025-07-31,7
-RCS0507,2025-07-31,IFM partner,Building project,Furniture refresh on floor 4,4,Low,IFM partner,Closed,2025-09-19,50
-RCS0508,2025-07-31,IFM partner,Building project,Restroom renovation on floor 4,4,Low,IFM partner,Closed,2025-08-29,29
-RCS0509,2025-07-31,VP Regional Client Services,Event support,Volunteer day logistics,0,Low,Workplace experience team,Closed,2025-08-06,6
-RCS0510,2025-08-07,IFM partner,Building project,LED lighting retrofit,0,Low,IFM partner,Closed,2025-08-24,17
-RCS0511,2025-08-07,Workplace experience team,Workplace programs,Rotating vegan menu review,0,Low,Workplace experience team,Closed,2025-08-24,17
-RCS0512,2025-08-07,IFM partner,Maintenance,Water leak in floor 2 pantry,2,High,IFM partner,Closed,2025-08-19,12
-RCS0513,2025-08-07,Workplace experience team,Workplace programs,Room booking no-show policy,0,High,Workplace experience team,Closed,2025-08-17,10
-RCS0514,2025-08-07,Workplace experience team,Workplace programs,Newsletter content plan,0,Medium,Workplace experience team,Monitoring,,
-RCS0515,2025-08-14,IFM partner,Building project,Restroom renovation on floor 5,5,Medium,IFM partner,Closed,2025-09-05,22
-RCS0516,2025-08-14,Workplace experience team,Workplace programs,Locker app rollout follow-up,0,Low,Workplace experience team,Closed,2025-08-26,12
-RCS0517,2025-08-14,Service vendor,Vendor performance,Janitorial coverage gaps on floor 1,1,Low,Service vendor,Closed,2025-09-04,21
-RCS0518,2025-08-14,VP Regional Client Services,Event support,Volunteer day logistics,0,Medium,IFM partner,Closed,2025-08-27,13
-RCS0519,2025-08-21,IFM partner,Health and safety,AED and first aid kit audit,0,Medium,IFM partner,Closed,2025-08-27,6
-RCS0520,2025-08-21,IFM partner,Building project,LED lighting retrofit,0,Medium,IFM partner,Closed,2025-09-05,15
-RCS0521,2025-08-21,Service vendor,Vendor performance,Cafe service speed at lunch peak,0,Low,Service vendor,Closed,2025-09-06,16
-RCS0522,2025-08-21,IFM partner,Maintenance,Generator test notice,0,Medium,IFM partner,Closed,2025-09-21,31
-RCS0523,2025-08-21,IFM partner,Building project,Window washing schedule,0,High,IFM partner,Closed,2025-09-13,23
-RCS0524,2025-08-28,IFM partner,Maintenance,Badge reader fault at floor 7 entrance,7,Medium,IFM partner,Closed,2025-09-24,27
-RCS0525,2025-08-28,IFM partner,Building project,Carpet replacement on floor 5,5,Medium,IFM partner,Open,,
-RCS0526,2025-08-28,IFM partner,Building project,Carpet replacement on floor 6,6,Low,IFM partner,Closed,2025-09-10,13
-RCS0527,2025-08-28,IFM partner,Maintenance,Plumbing repair on floor 3,3,Medium,IFM partner,Closed,2025-09-04,7
-RCS0528,2025-09-04,VP Regional Client Services,Event support,Town hall setup and AV,0,Medium,Workplace experience team,Closed,2025-09-28,24
-RCS0529,2025-09-04,Service vendor,Vendor performance,Catering delivery late arrival,0,High,Service vendor,Closed,2025-09-13,9
-RCS0530,2025-09-04,VP Regional Client Services,Event support,Volunteer day logistics,0,Low,Workplace experience team,Closed,2025-09-20,16
-RCS0531,2025-09-04,Workplace experience team,Workplace programs,Locker app rollout follow-up,0,Medium,Workplace experience team,Closed,2025-09-20,16
-RCS0532,2025-09-11,IFM partner,Maintenance,Badge reader fault at floor 6 entrance,6,Medium,IFM partner,Closed,2025-09-20,9
-RCS0533,2025-09-11,Workplace experience team,Workplace programs,Clean desk campaign update,0,Low,IFM partner,Closed,2025-09-25,14
-RCS0534,2025-09-11,IFM partner,Health and safety,Floor warden roster update,0,Medium,IFM partner,Closed,2025-09-16,5
-RCS0535,2025-09-11,IFM partner,Maintenance,Plumbing repair on floor 6,6,Medium,Service vendor,Closed,2025-09-19,8
-RCS0536,2025-09-11,VP Regional Client Services,Event support,Heritage month programming,0,Medium,Workplace experience team,Open,,
-RCS0537,2025-09-11,VP Regional Client Services,Space change,Desk count adjustment on floor 6,6,Low,Workplace experience team,Closed,2025-09-19,8
-RCS0538,2025-09-18,IFM partner,Maintenance,Generator test notice,0,Low,IFM partner,Closed,2025-09-24,6
-RCS0539,2025-09-18,IFM partner,Maintenance,Generator test notice,0,Medium,IFM partner,Closed,2025-09-28,10
-RCS0540,2025-09-25,Service vendor,Vendor performance,Pantry restock delays,0,High,IFM partner,Open,,
-RCS0541,2025-09-25,IFM partner,Health and safety,Floor warden roster update,0,High,Workplace experience team,Open,,
-RCS0542,2025-09-25,VP Regional Client Services,Event support,Holiday celebration planning,0,High,Workplace experience team,Open,,
-RCS0543,2025-09-25,IFM partner,Maintenance,HVAC balancing on floor 3,3,High,IFM partner,Open,,
+RCS0507,2025-07-31,IFM partner,Building project,Furniture refresh on floor 4,4,Low,IFM partner,Open,,
+RCS0508,2025-07-31,IFM partner,Building project,Restroom renovation on floor 4,4,Low,IFM partner,Open,,
+RCS0509,2025-07-31,VP Regional Client Services,Event support,Volunteer day logistics,0,Low,Workplace experience team,Open,,
